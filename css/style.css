@@ -1,0 +1,772 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  height: 6900px;
+  background-color: #f0ecdd;
+}
+
+.nav-bar {
+  background-color: #f0ecdd;
+  width: 100vw;
+  height: 50px;
+  position: fixed;
+  top: 0;
+  z-index: 90;
+}
+.home-icon {
+  font-size: 20px;
+  color: #0046f9;
+}
+.nav-content {
+  margin: 14px 24px 0 24px;
+}
+.search-box {
+  border: none;
+  border-radius: 15px;
+  width: 240px;
+  height: 25px;
+  margin-left: 15px;
+  padding-left: 32px;
+  position: relative;
+}
+.search-icon {
+  position: absolute;
+  z-index: 50;
+  margin-left: 24px;
+  margin-top: 6px;
+  font-size: 15px;
+}
+
+.nav-links {
+  float: right;
+  height: 24px;
+}
+.nav-links li {
+  list-style: none;
+  display: inline-block;
+}
+
+.nav-links a {
+  text-decoration: none;
+  margin-right: 32px;
+  font-family: "Poiret One", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  color: #0046f9;
+  font-size: 17px;
+  position: relative;
+}
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 0;
+  background-color: #0046f9;
+  bottom: 0;
+  left: 0;
+  opacity: 0;
+  margin-top: 3px;
+}
+.nav-links a:hover::after {
+  width: 100%;
+  height: 1px;
+  opacity: 1;
+  transition: 1.5s;
+}
+.blog-Dropdown a:hover::after {
+  background-color: #f0ecdd;
+}
+.Dropdown {
+  position: relative;
+}
+.blog-Dropdown a {
+  font-family: "Poiret One", sans-serif;
+  font-weight: 500;
+  color: #f0ecdd;
+  font-style: normal;
+  line-height: 30px;
+}
+.blog-Dropdown {
+  position: absolute;
+  background-color: #0046f9;
+  width: 130px;
+  height: 130px;
+  border-radius: 10px;
+  padding: 13px 6px;
+  opacity: 0;
+  visibility: hidden;
+}
+.Dropdown:hover .blog-Dropdown {
+  opacity: 1;
+  visibility: visible;
+}
+.main-page {
+  background-image: url(../images/Bakery\ Flyer\ \(4\).png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  width: 100%;
+  height: 100vh;
+}
+.main-content {
+  position: absolute;
+  width: 50%;
+  top: 55%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+.main-title {
+  font-family: "Six Caps", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: 7px;
+  font-size: 150px;
+  color: #0046f9;
+  margin-bottom: 1px;
+}
+.main-des {
+  font-family: "Poiret One", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 30px;
+  margin-top: 1px;
+}
+.main-btn {
+  padding: 10px 30px;
+  font-family: "Cookie", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 29px;
+  border: 0px;
+  border-radius: 3px;
+  margin: 20px 0;
+}
+.main-btn1 {
+  background-color: #f0ecdd;
+}
+.main-btn2 {
+  background-color: #0046f9;
+}
+.main-btn:hover {
+  opacity: 0.6;
+}
+.section1,
+.section3,
+.section6,
+.section4 {
+  width: 80%;
+  margin: auto;
+  height: 100vh;
+}
+.section2 {
+  width: 100%;
+  margin: auto;
+  height: 900px;
+  background-color: #ddee92;
+}
+.section8,
+.section9 {
+  width: 70%;
+  margin: auto;
+  height: 100vh;
+}
+.welcome-title,
+.prod-title,
+.offer-title,
+.pricing-title,
+.why-title,
+.table-title,
+.news-title,
+.team-title {
+  font-family: "Six Caps", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: #0046f9;
+  font-size: 60px;
+  text-align: center;
+  padding: 50px 0 5px;
+}
+.welcome-card {
+  float: left;
+  width: 30%;
+  height: 300px;
+  border: 2px solid black;
+  border-radius: 10%;
+  text-align: center;
+  padding: 20px;
+  position: relative;
+  margin: 50px 0 0 0;
+  z-index: 1;
+}
+.welcome-card2 {
+  margin: 50px 5%;
+}
+.welcome-card::before {
+  content: "";
+  background-color: #c9dd6d;
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  width: 20%;
+  height: 20%;
+  border-radius: 10%;
+  opacity: 0;
+  transition: 1s;
+}
+.welcome-card:hover::before {
+  width: 100%;
+  height: 100%;
+  opacity: 0.3;
+  transition: 1s;
+}
+.welcome-card:hover .menu-title {
+  color: white;
+}
+.menu-icon {
+  color: #0046f9;
+  font-size: 30px;
+}
+.menu-title {
+  font-family: "Poiret One", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  text-transform: uppercase;
+  font-size: 30px;
+  color: black;
+  padding: 20px 0 0 0;
+}
+
+.menu-des {
+  font-family: "Poiret One", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 25px;
+  color: black;
+  padding: 40 0 60;
+}
+.welcome-card:hover .menu-des {
+  font-weight: 800;
+  opacity: 0.8;
+}
+.menu-link a {
+  font-family: "Cookie", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 25px;
+  text-decoration: none;
+  color: #0046f9;
+  cursor: pointer;
+}
+.underline {
+  background-color: black;
+  width: 170px;
+  height: 3px;
+  margin: auto;
+}
+.prod-page {
+  width: 60%;
+  margin: auto;
+}
+.prod-container {
+  margin: 60px 0 0 0;
+}
+.prod-img {
+  position: relative;
+  float: left;
+  width: 30%;
+  margin: 0 auto 25px;
+  border: 1px solid #0046f9;
+}
+.prod-img2,
+.prod-img5 {
+  margin: 0 5% 0 5%;
+}
+.prod-img img {
+  width: 100%;
+  height: auto;
+}
+.prod-overlay {
+  background-color: rgba(201, 221, 109, 0.7);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  visibility: hidden;
+  text-align: center;
+  font-size: 20px;
+}
+.prod-img:hover .prod-overlay {
+  visibility: visible;
+  transition: 1s;
+}
+.prod-img i {
+  position: relative;
+  z-index: 3;
+  cursor: pointer;
+  font-size: 30px;
+}
+.prod-overlay > h2,
+.prod-overlay > p,
+.prod-overlay > i {
+  text-align: center;
+  color: #0046f9;
+  padding: 40px 10px 0 10px;
+}
+.offer-page {
+  margin-top: 40px;
+}
+.offer-container {
+  margin-top: 40px;
+  overflow: auto;
+}
+.offer-card {
+  float: left;
+  width: 30%;
+  height: 190px;
+  border: 2px solid #0046f9;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 20px 0;
+  position: relative;
+}
+.offer-card2,
+.offer-card5 {
+  margin: 20px 5%;
+}
+.offer-icon {
+  position: absolute;
+  top: 17;
+  left: 10;
+  color: #0046f9;
+}
+.offer-card i {
+  color: #0046f9;
+}
+.offer-card::after {
+  content: "";
+  background-color: rgba(201, 221, 109, 0.3);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-radius: 15px;
+}
+.offer-card:hover::after {
+  width: 100%;
+  height: 100%;
+  transition: 0.5s;
+}
+.offer-card h2 {
+  font-family: "Poiret One", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  text-transform: uppercase;
+  font-size: 30px;
+  padding: 4px 2px 40px 30px;
+}
+.offer-card:hover h2 {
+  color: #0046f9;
+}
+.offer-card:hover p {
+  color: rgba(0, 0, 0, 0.649);
+}
+.offer-card p {
+  font-family: "Poiret One", sans-serif;
+  font-weight: 800;
+  font-size: 18px;
+  font-style: bold;
+  padding: 0 2px 5px 30px;
+}
+.choose-us-page {
+  overflow: auto;
+  padding: 100px 0;
+}
+.why-part {
+  float: left;
+  line-height: 40px;
+}
+.why-part h4 {
+  font-family: "Poiret One", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 20px;
+  text-transform: uppercase;
+  color: rgb(12, 96, 170);
+  padding: 25px 0;
+}
+.why-part p {
+  font-family: "Poiret One", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+  font-size: 19px;
+  padding: 10px 0;
+}
+.choose-us-img {
+  float: right;
+}
+.choose-us-img img {
+  width: 350px;
+  height: 450px;
+}
+.dotts {
+  overflow: auto;
+  width: 66px;
+  margin: 10px auto;
+}
+.dot {
+  float: left;
+  width: 12px;
+  height: 12px;
+  margin: 0 5px;
+  border-radius: 50%;
+  background-color: #ddee92;
+}
+.dot1 {
+  background-color: #0046f9;
+}
+.dot:hover {
+  background-color: #0046f9;
+}
+.section5 {
+  overflow: auto;
+}
+.statistics {
+  background-image: url(../images/2Bakery\ Flyer.png);
+  background-size: cover;
+  background-attachment: fixed;
+  width: 100%;
+  height: 400px;
+  margin-top: 200px;
+  margin-bottom: 110px;
+  overflow: auto;
+}
+.statics {
+  font-family: "Poiret One", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+  float: left;
+  width: 15%;
+  margin: 130px 5% 0;
+  text-align: center;
+  line-height: 28px;
+  font-size: 25px;
+}
+.statics i {
+  color: #0046f9;
+  padding: 15px;
+  font-size: 40px;
+  text-align: center;
+}
+.pricing-sec {
+  overflow: auto;
+}
+.tables {
+  width: 30%;
+  height: 450px;
+  border: 1px solid black;
+  text-align: center;
+  float: left;
+  margin-top: 50px;
+  border-radius: 10px;
+  position: relative;
+}
+.tables::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 0;
+  background-color: rgba(201, 221, 109, 0.7);
+  border-radius: 10px;
+  opacity: 0.5;
+}
+.tables:hover::after {
+  width: 100%;
+  height: 100%;
+  transition: 1s;
+  opacity: 0.5;
+}
+.pricing-table2 {
+  margin: 50px 5%;
+}
+.circle {
+  width: 100px;
+  height: 100px;
+  border: 2px solid #0046f9;
+  border-radius: 50%;
+  margin: auto;
+}
+.circle h4 {
+  font-size: 40px;
+  padding-top: 13px;
+}
+.tables p {
+  font-family: "Poiret One", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+  line-height: 20px;
+  padding: 12px 0 9px;
+}
+.tables button {
+  padding: 0 60px;
+  margin-top: 10px;
+  font-family: "Cookie", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 29px;
+  border: 0px;
+  border-radius: 3px;
+  z-index: 90;
+  position: relative;
+  background-color: #0046f9;
+  color: #f0ecdd;
+  border-radius: 4px;
+}
+.section7 {
+  overflow: auto;
+}
+.customer-Review {
+  background-image: url(../images/pexels-aysenur-sahin-57769289-12734566.jpg);
+  background-size: cover;
+  background-attachment: fixed;
+  width: 100%;
+  height: 390px;
+  margin-top: 110px;
+  margin-bottom: 110px;
+}
+.review1 {
+  margin-left: 20%;
+}
+.review1,
+.review2 {
+  font-family: "Poiret One", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+  width: 30%;
+  height: 160px;
+  background-color: #f0ecdd8e;
+  padding: 10px 10px 5px;
+  float: left;
+}
+.review2 {
+  margin: 110px 5%;
+}
+.review1 {
+  margin: 110px 5% 0 15%;
+}
+.review {
+  position: relative;
+}
+.img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+.imgs,
+.img-des {
+  display: inline-block;
+}
+.img-des {
+  position: absolute;
+  top: 10px;
+  left: 110px;
+}
+.customer-Review p {
+  padding: 8px;
+}
+.team-member {
+  width: 30%;
+  height: 400px;
+  background-color: #ddee92;
+  position: relative;
+  float: left;
+  border-radius: 15px;
+}
+.team-underline {
+  margin-bottom: 40px;
+}
+.team-member2 {
+  margin: auto 5%;
+}
+.team-member::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 0;
+  background-color: rgba(201, 221, 109, 0.3);
+  visibility: hidden;
+}
+.team-member:hover::after {
+  width: 100%;
+  height: 100%;
+  visibility: visible;
+  transition: 1s;
+}
+.team-member:hover .team-info h3 {
+  color: #0046f9;
+}
+.team-member:hover .team-info p {
+  color: #0535a5;
+}
+.team-img {
+  width: 80%;
+  margin: 20px auto;
+}
+.team-img img {
+  height: 270px;
+  width: 100%;
+}
+.team-icon {
+  position: absolute;
+  top: 5%;
+  right: 10%;
+}
+.team-icon a {
+  display: block;
+  text-decoration: none;
+  background-color: #f0ecdd;
+  width: 40px;
+  padding: 10px;
+  text-align: center;
+  font-size: 20px;
+  visibility: hidden;
+}
+.team-member:hover .team-icon a {
+  visibility: visible;
+  transition: 1.9s;
+}
+.team-info h3 {
+  font-family: "Poiret One", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+  font-size: 26px;
+  padding-bottom: 6px;
+}
+.team-info {
+  text-align: center;
+  padding: 20px;
+}
+.team-info h3 {
+}
+.team-info p {
+  font-family: "Poiret One", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+.news-underline {
+  margin-bottom: 40px;
+}
+.news {
+  display: inline-block;
+  position: relative;
+  z-index: 0;
+  width: 30%;
+  height: 400px;
+  padding: 15px;
+  border: 1px solid #0046f9;
+  border-radius: 8px;
+  text-align: center;
+}
+.news::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 0;
+  z-index: -1;
+  background-color: rgba(201, 221, 109, 0.3);
+  transition: height 0.5s;
+}
+.news:hover::before {
+  height: 100%;
+}
+.news2 {
+  margin: 0 4%;
+}
+.news img {
+  display: block;
+  width: 100%;
+  height: 230px;
+  border-radius: 8px;
+}
+.news-des i {
+  color: #0046f9;
+  padding: 5px;
+}
+.news-des span {
+  font-family: "Poiret One", sans-serif;
+  font-weight: 800;
+}
+.news-des h3 {
+  font-family: "Poiret One", sans-serif;
+  font-weight: 600;
+  padding: 5px;
+}
+.news-des h4 {
+  font-family: "Poiret One", sans-serif;
+  font-weight: 400;
+  padding: 5px;
+  font-size: 20px;
+}
+.news-des p {
+  font-family: "Cookie", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 25px;
+  padding: 5px;
+}
+.news-des a {
+  text-decoration: none;
+}
+.footer {
+  text-align: center;
+  background: #ddee92;
+  padding: 20px 0;
+  font-family: Arial, sans-serif;
+}
+.footer-img img {
+  width: 170px;
+  height: 135px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.footer-icons {
+  margin: 12px 0;
+}
+.footer-icons a {
+  display: inline-block;
+  width: 35px;
+  height: 35px;
+  line-height: 38px;
+  margin: 0 2px;
+  border-radius: 50%;
+  background: #0046f9;
+  color: #fff;
+  font-size: 18px;
+  transition: background 0.3s;
+  padding: 9px;
+}
+.footer-icons a:hover {
+  background: #a88e30;
+  opacity: 0.5;
+}
+
+.copywrite {
+  font-size: 11px;
+  font-weight: bold;
+  color: #555;
+}
